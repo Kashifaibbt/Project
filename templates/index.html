@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My First Flask App</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>🚀 My First Flask App</h1>
+
+        <button onclick="getMessage()">Get Backend Message</button>
+        <p id="message"></p>
+
+        <hr>
+
+        <button onclick="incrementCounter()">Increment Counter</button>
+        <p>Counter: <span id="counter">0</span></p>
+
+        <hr>
+
+        <h3>Submit Your Name</h3>
+        <input type="text" id="nameInput" placeholder="Enter your name">
+        <button onclick="submitName()">Submit</button>
+        <p id="response"></p>
+    </div>
+
+<script src="/static/script.js"></script>
+</body>
+</html>
