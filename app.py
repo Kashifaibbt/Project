@@ -8,6 +8,10 @@ counter = 0
 def home():
     return render_template("index.html")
 
+@app.route("/home")
+def home_redirect():
+    return render_template("home.html")
+
 @app.route("/api/message")
 def message():
     return jsonify({"message": "Hello from Flask Backend 🚀"})
